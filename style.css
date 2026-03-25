@@ -1,0 +1,90 @@
+:root {
+    --primary-orange: #ff5722;
+    --card-bg: rgba(255, 255, 255, 0.95);
+    --text-main: #1d1d1f;
+}
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1534067783941-51c9c23ecefd?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.shadow-hover {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.shadow-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6) !important;
+}
+
+.tabs-scroll {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+    scrollbar-width: none;
+}
+
+.day-tab {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 12px 20px;
+    min-width: 110px;
+    text-align: center;
+}
+
+.day-tab.active {
+    background: var(--primary-orange);
+}
+
+.chart-card {
+    background: var(--card-bg);
+    border-radius: 28px;
+    padding: 25px;
+    color: var(--text-main);
+    width: 100%;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.detail-box {
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    color: var(--text-main);
+}
+
+.detail-box span {
+    display: block;
+    color: #86868b;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.search-pill {
+    background: white;
+    border-radius: 25px;
+    padding: 8px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.search-pill input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 180px;
+}
